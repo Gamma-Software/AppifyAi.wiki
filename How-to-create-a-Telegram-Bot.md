@@ -52,4 +52,4 @@ To get the chat ID you need the bot token given previously by the BotFather, fol
   ]
 }}
 ```
-4. In this case the chat id is `1282108405`
+4. In this case the chat id is `0987654321`

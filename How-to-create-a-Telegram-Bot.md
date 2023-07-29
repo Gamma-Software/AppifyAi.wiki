@@ -10,11 +10,12 @@ You'll have to get the bot token and chat id.
 
 ## Get the Bot Token
 
-1. Create a bot after talking with @BotFather with the command /newbot
-2. Set a name for the bot like MyAwesomeBot
-3. Set an id for the bot like (it must end with the prefix _bot) my_awesome_bot
-4. BotFather will give you the bot token, keep it preciously in order to get the [ChatID](#Get-the-chat-ID)
-5. You now can open a new chat and start it with the command /start
+1. Open Telegram, search for @BotFather bot and start a conversation
+2. Create a bot with the command /newbot
+3. Set a name for the bot like MyAwesomeBot
+4. Set an id for the bot like (it must end with the prefix _bot) my_awesome_bot
+5. BotFather will give you the bot token, keep it preciously in order to get the [ChatID](#Get-the-chat-ID)
+6. You now can open a new chat and start it with the command /start
 
 ## Get the chat ID
 

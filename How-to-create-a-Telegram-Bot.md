@@ -13,7 +13,7 @@ You'll have to get the bot token and chat id.
 1. Create a bot after talking with @BotFather with the command /newbot
 2. Set a name for the bot like MyAwesomeBot
 3. Set an id for the bot like (it must end with the prefix _bot) my_awesome_bot
-4. BotFather will give you the bot [[token]], keep it preciously in order to get the [ChatID](#Get-the-chat-ID)
+4. BotFather will give you the bot token, keep it preciously in order to get the [ChatID](#Get-the-chat-ID)
 5. You now can open a new chat and start it with the command /start
 
 ## Get the chat ID
@@ -21,7 +21,7 @@ You'll have to get the bot token and chat id.
 To get the chat ID you need the bot token given previously by the BotFather, follow these simple steps:
 1. Start the chat with the bot with the command /start
 2. Send a random message
-3. Open your web browser and enter this url `https://api.telegram.org/bot<YourBOTToken>/getUpdates` (where `YourBOTToken` is the bot [[token]]):
+3. Open your web browser and enter this url `https://api.telegram.org/bot<YourBOTToken>/getUpdates` (where `YourBOTToken` is the bot token):
 ```json
 {"ok":true,"result":[{"update_id":xxxxxxx,
 "message":{"message_id":3,"from":{"id":xxxxxxxx,"is_bot":false,"first_name":"Valentin","last_name":"Rudloff","username":"valentinrudloff","language_code":"en"},"chat":{"id":1282108405,"first_name":"Valentin","last_name":"Rudloff","username":"valentinrudloff","type":"private"},"date":xxxxxxx,"text":"test"}}]}

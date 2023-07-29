@@ -23,7 +23,33 @@ To get the chat ID you need the bot token given previously by the BotFather, fol
 2. Send a random message
 3. Open your web browser and enter this url `https://api.telegram.org/bot<YourBOTToken>/getUpdates` (where `YourBOTToken` is the bot token):
 ```json
-{"ok":true,"result":[{"update_id":xxxxxxx,
-"message":{"message_id":3,"from":{"id":xxxxxxxx,"is_bot":false,"first_name":"Valentin","last_name":"Rudloff","username":"valentinrudloff","language_code":"en"},"chat":{"id":1282108405,"first_name":"Valentin","last_name":"Rudloff","username":"valentinrudloff","type":"private"},"date":xxxxxxx,"text":"test"}}]}
+{
+  "ok": true,
+  "result": [
+    {
+      "update_id": "1234567890",
+      "message": {
+        "message_id": 3,
+        "from": {
+          "id": "1234567890",
+          "is_bot": false,
+          "first_name": "Valentin",
+          "last_name": "Rudloff",
+          "username": "valentinrudloff",
+          "language_code": "en"
+        },
+        "chat": {
+          "id": "0987654321",
+          "first_name": "Valentin",
+          "last_name": "Rudloff",
+          "username": "valentinrudloff",
+          "type": "private"
+        },
+        "date": "1234567890",
+        "text": "test"
+      }
+    }
+  ]
+}}
 ```
 4. In this case the chat id is `1282108405`

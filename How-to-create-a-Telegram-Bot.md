@@ -1,6 +1,6 @@
-Using [[python]] and the request library we can communicate with a [[bot]] .  
+Using python and the request library we can communicate with a bot.
 
-This simple function will send a message to a telegram [[bot]]:
+This simple function will send a message to a telegram bot:
 ```python
 def telegram_bot_sendtext(bot_message, bot_token, bot_chat_id):
 	return requests.get("https://api.telegram.org/bot" + bot_token + "/sendMessage?chat_id=" + bot_chat_id + "&parse_mode=Markdown&text=" + bot_message).json()
@@ -18,7 +18,7 @@ You'll have to get the bot token and chat id.
 
 ## Get the chat ID
 
-To get the chat ID you need the bot [[token]] given previously by the BotFather, follow these simple steps:
+To get the chat ID you need the bot token given previously by the BotFather, follow these simple steps:
 1. Start the chat with the bot with the command /start
 2. Send a random message
 3. Open your web browser and enter this url `https://api.telegram.org/bot<YourBOTToken>/getUpdates` (where `YourBOTToken` is the bot [[token]]):
